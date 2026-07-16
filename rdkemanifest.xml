@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github" fetch="https://github.com/vbabypublic" />
+
+  <default remote="github" sync-j="4" />
+
+  <project
+      name="meta-yocto"
+      path="meta-yocto"
+      revision="wrynose" />
+
+  <project
+      name="openembedded-core"
+      path="openembedded-core"
+      revision="wrynose" />
+
+  <project
+      name="bitbake"
+      path="bitbake"
+      revision="2.18" />
+</manifest>
